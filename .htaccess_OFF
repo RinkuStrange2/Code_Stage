@@ -1,0 +1,10 @@
+order deny,allow
+deny from all
+# IP home Nils - 89.88.229.113
+allow from 89.88.229.113
+# IP Tribu - 80.12.89.196 (bureau LeMansDSI)
+allow from 80.12.89.196
+# IP ?? - 33.33.157.244
+allow from 33.33.157.244
+# IP home Julia - 2.13.69.75
+allow from 2.13.69.75
